@@ -1,0 +1,648 @@
+{
+  "metadata": {
+    "nombre": "Repositorio de Conocimiento - EIIS UNSAAC",
+    "escuela": "Ingeniería Informática y Sistemas",
+    "universidad": "Universidad Nacional de San Antonio Abad del Cusco",
+    "version": "1.1",
+    "semestre": "2026-1",
+    "fuentes": [
+      "Reglamento de Tutoría Académica UNSAAC - Resolución CU-0220-2017",
+      "Malla Curricular Ingeniería Informática 2025",
+      "Manual de Usuario Alumno - Sistema Académico UNSAAC"
+    ]
+  },
+  "tutorias": {
+    "proceso": [
+      {
+        "pregunta": "¿Qué es la tutoría académica en la UNSAAC?",
+        "respuesta": "La Tutoría Académica es un proceso permanente de acompañamiento durante la formación de los estudiantes. Se concreta mediante la atención personalizada o grupal brindada por docentes, orientando y dando seguimiento a la trayectoria académica del estudiante en los aspectos psicosociales, cognitivos y afectivos del aprendizaje, para fortalecer su formación integral y asegurar su permanencia y culminación de la carrera. (Art. 3° - Reglamento CU-0220-2017)",
+        "categoria": "tutorias",
+        "subcategoria": "proceso"
+      },
+      {
+        "pregunta": "¿Cuáles son los fines de la tutoría académica?",
+        "respuesta": "La tutoría tiene como finalidad primordial constituirse como un medio para hacer auténticos los fines señalados por la Ley Universitaria. Se centra en que la enseñanza-aprendizaje, profesionalización e investigación científica se realicen en un marco de excelencia integral y sostenible, mediante un seguimiento permanente basado en principios de inclusión social y respeto al Estado Constitucional de Derecho. También es reconocida como carga académica no lectiva. (Art. 4° - Reglamento CU-0220-2017)",
+        "categoria": "tutorias",
+        "subcategoria": "proceso"
+      },
+      {
+        "pregunta": "¿Cuándo se realizan las tutorías durante el semestre?",
+        "respuesta": "En cada semestre son fundamentales tres momentos clave: primero, al comienzo del curso académico; segundo, después de la primera evaluación parcial según el cronograma de actividades académicas; y tercero, una semana antes de la finalización del semestre. Sin perjuicio de esto, el tutor puede convocar más reuniones y el estudiante puede solicitarlas según sus necesidades. (Art. 12° - Reglamento CU-0220-2017)",
+        "categoria": "tutorias",
+        "subcategoria": "proceso"
+      },
+      {
+        "pregunta": "¿Desde cuándo hasta cuándo dura la tutoría?",
+        "respuesta": "La tutoría se realiza durante todo el periodo de profesionalización, desde el ingreso hasta la culminación de los estudios de pregrado. Los estudiantes son asignados a sus tutores desde el primer semestre hasta culminar el plan curricular de la Escuela Profesional. (Art. 7° y Art. 14° - Reglamento CU-0220-2017)",
+        "categoria": "tutorias",
+        "subcategoria": "proceso"
+      },
+      {
+        "pregunta": "¿Qué hace el tutor en el primer semestre?",
+        "respuesta": "En el primer semestre académico de Estudios Generales, el Tutor Académico dedicará especial atención a facilitar la transición y adaptación de los estudiantes a la enseñanza universitaria. (Art. 13.5° - Reglamento CU-0220-2017)",
+        "categoria": "tutorias",
+        "subcategoria": "proceso"
+      },
+      {
+        "pregunta": "¿Qué hace el tutor en los últimos semestres?",
+        "respuesta": "En los últimos cursos del pregrado, la actividad del tutor se centra en la preparación del tutorado ante la futura salida a la vida profesional, en colaboración con los órganos y servicios establecidos por la Universidad. (Art. 13.6° - Reglamento CU-0220-2017)",
+        "categoria": "tutorias",
+        "subcategoria": "proceso"
+      },
+      {
+        "pregunta": "¿Quiénes son los sujetos del proceso tutorial?",
+        "respuesta": "Son dos sujetos: el Tutor, que es el docente universitario con régimen de tiempo completo o dedicación exclusiva, acreditado para promover la formación integral en conocimientos, habilidades y valores éticos; y el Tutorado, que es el estudiante universitario. (Art. 6° - Reglamento CU-0220-2017)",
+        "categoria": "tutorias",
+        "subcategoria": "proceso"
+      },
+      {
+        "pregunta": "¿Puedo cambiar de tutor?",
+        "respuesta": "Sí. Cualquier estudiante puede solicitar de forma razonada al Comité Tutorial de la Escuela el cambio de Tutor Académico. El Comité lo resolverá previa audiencia del tutor, y en última instancia por el Vicerrectorado Académico. (Art. 14° - Reglamento CU-0220-2017)",
+        "categoria": "tutorias",
+        "subcategoria": "proceso"
+      },
+      {
+        "pregunta": "¿La información que comparto con mi tutor es confidencial?",
+        "respuesta": "Sí. Los Tutores Académicos tienen deber de confidencialidad respecto de la información que reciban de los estudiantes, que no sea estrictamente necesaria para el desarrollo de sus funciones. El tratamiento de datos debe respetar la normativa de Protección de Datos de Carácter Personal. (Art. 15° - Reglamento CU-0220-2017)",
+        "categoria": "tutorias",
+        "subcategoria": "proceso"
+      },
+      {
+        "pregunta": "¿Cómo coordino una reunión con mi tutor académico?",
+        "respuesta": "Puedes solicitar una reunión con tu tutor directamente. El reglamento establece que el tutor organiza su atención tutorial y que el estudiante puede solicitar reuniones adicionales según sus necesidades. Los tres momentos obligatorios son: inicio del semestre, después de la primera evaluación parcial, y una semana antes de finalizar el semestre. Si necesitas una reunión fuera de esos momentos, comunícate directamente con tu tutor o a través de la Dirección de la Escuela Profesional. (Art. 12° - Reglamento CU-0220-2017)",
+        "categoria": "tutorias",
+        "subcategoria": "proceso"
+      },
+      {
+        "pregunta": "¿Cómo puedo saber quién es mi tutor asignado?",
+        "respuesta": "Los estudiantes son asignados a sus tutores desde el primer semestre. La asignación es realizada por el Comité Tutorial de la Escuela Profesional y formalizada mediante resolución de decanato. Para saber quién es tu tutor, puedes consultar directamente en la Dirección de la Escuela Profesional de Ingeniería Informática y Sistemas. (Art. 14° - Reglamento CU-0220-2017)",
+        "categoria": "tutorias",
+        "subcategoria": "proceso"
+      },
+      {
+        "pregunta": "¿Hay programas de tutoría para los estudiantes nuevos?",
+        "respuesta": "Sí. En el primer semestre académico de Estudios Generales, el Tutor Académico dedica especial atención a facilitar la transición y adaptación de los estudiantes a la enseñanza universitaria. Todo estudiante tiene asignado un Tutor Académico desde el inicio de sus estudios. (Art. 13.5° - Reglamento CU-0220-2017)",
+        "categoria": "tutorias",
+        "subcategoria": "proceso"
+      },
+      {
+        "pregunta": "¿Cuál es la base legal del Reglamento de Tutoría Académica?",
+        "respuesta": "El reglamento se sustenta en la Ley Universitaria N.° 30220 (Art. 87.5) y en el Estatuto de la UNSAAC (Art. 195.5). (Art. 2° - Reglamento CU-0220-2017)",
+        "categoria": "tutorias",
+        "subcategoria": "proceso"
+      },
+      {
+        "pregunta": "¿Cuándo y mediante qué resolución se aprobó el Reglamento de Tutoría Académica?",
+        "respuesta": "El reglamento fue aprobado por Resolución N.° CU-0220-2017-UNSAAC, de fecha 24 de mayo de 2017, y se implementó a partir del Semestre Académico 2017-II. (Reglamento CU-0220-2017, Disposición Complementaria Tercera)",
+        "categoria": "tutorias",
+        "subcategoria": "proceso"
+      },
+      {
+        "pregunta": "¿La tutoría académica es una obligación del docente o una carga adicional voluntaria?",
+        "respuesta": "Es una actividad reconocida como responsabilidad social de la UNSAAC con sus estudiantes y se considera carga académica no lectiva del docente tutor, es decir, forma parte de sus obligaciones, aunque no sea dictado de clases. (Art. 4° - Reglamento CU-0220-2017)",
+        "categoria": "tutorias",
+        "subcategoria": "proceso"
+      },
+      {
+        "pregunta": "¿Cuáles son los objetivos primordiales de la actividad tutorial?",
+        "respuesta": "Entre otros: implementar un sistema de tutoría integrado a la formación académica; mejorar permanentemente la calidad educativa; brindar al estudiante apoyo académico integral según sus necesidades, intereses y aptitudes; favorecer la reflexión del tutorado sobre su desarrollo personal; contribuir a reducir la deserción incrementando el aprovechamiento académico; establecer un clima de confianza; desarrollar la capacidad del tutorado para asumir responsabilidades; fomentar el autoaprendizaje; y derivar al tutorado a instancias especializadas cuando su rendimiento se vea afectado por causas no académicas. (Art. 5° - Reglamento CU-0220-2017)",
+        "categoria": "tutorias",
+        "subcategoria": "proceso"
+      }
+    ],
+    "tipos": [
+      {
+        "pregunta": "¿Cuáles son los tipos de tutoría que existen?",
+        "respuesta": "La tutoría se ejerce de manera personalizada (individual) y grupal. Se concreta mediante entrevistas programadas, comentarios de trabajos u otras actividades útiles para los fines perseguidos. El profesor organiza su atención tutorial ajustándose a la programación docente. (Art. 12.1° - Reglamento CU-0220-2017)",
+        "categoria": "tutorias",
+        "subcategoria": "tipos"
+      },
+      {
+        "pregunta": "¿En qué dimensiones trabaja la tutoría?",
+        "respuesta": "La tutoría trabaja en tres dimensiones: académica (habilidades de estudio, pensamiento crítico, toma de decisiones); personal (autoconocimiento, responsabilidad, habilidades interpersonales); y profesional (conocer aptitudes propias, relación entre rendimiento y futuro laboral, actitud hacia el mundo del trabajo). (Art. 7° - Reglamento CU-0220-2017)",
+        "categoria": "tutorias",
+        "subcategoria": "tipos"
+      },
+      {
+        "pregunta": "¿Qué es la tutoría para estudiantes con matrícula condicionada?",
+        "respuesta": "Es obligatorio asignar un tutor al estudiante con matrícula condicionada. Esta es una medida de apoyo especial para estudiantes con bajo rendimiento académico u otras circunstancias que afectan su desempeño. (Art. 4° - Reglamento CU-0220-2017)",
+        "categoria": "tutorias",
+        "subcategoria": "tipos"
+      },
+      {
+        "pregunta": "¿Cuántos estudiantes puede atender un tutor?",
+        "respuesta": "El número de tutorados por cada profesor, en la medida de lo posible, no supera los veinticinco (25) estudiantes. Si por el número de estudiantes no fuese posible, puede aumentarse el número por tutor o utilizarse docentes becarios u otros colaboradores, siempre bajo supervisión de un profesor ordinario. (Art. 14° - Reglamento CU-0220-2017)",
+        "categoria": "tutorias",
+        "subcategoria": "tipos"
+      }
+    ],
+    "comite_tutorial": [
+      {
+        "pregunta": "¿Qué es el Comité Tutorial de la Escuela?",
+        "respuesta": "Es el órgano que organiza el sistema tutorial de la Escuela Profesional. Está integrado por el Decano, el Director de Escuela Profesional y un docente elegido por Consejo de Facultad. Propone tutores para los estudiantes, administra la información tutorial y atiende casos individuales que requieran especial atención por los servicios de bienestar universitario. (Art. 8° y 9° - Reglamento CU-0220-2017)",
+        "categoria": "tutorias",
+        "subcategoria": "comite_tutorial"
+      },
+      {
+        "pregunta": "¿Cómo se evalúa el programa de tutorías?",
+        "respuesta": "Se realizan evaluaciones al finalizar el año académico por el Comité Tutorial de la Escuela Profesional. Se analizan indicadores como: cantidad y calidad de profesores participantes, cantidad de estudiantes, cumplimiento de objetivos, impacto sobre la tasa de deserción y permanencia, y nivel de satisfacción de estudiantes y docentes. (Art. 16° - Reglamento CU-0220-2017)",
+        "categoria": "tutorias",
+        "subcategoria": "comite_tutorial"
+      }
+    ],
+    "funciones_tutor": [
+      {
+        "pregunta": "¿Qué debe elaborar el tutor sobre cada estudiante que tiene a su cargo?",
+        "respuesta": "Cada tutor debe elaborar un expediente del tutorado que incluya: el diagnóstico inicial del estudiante según su desempeño académico, la implementación de estrategias de atención tutorial, la verificación de la mejora del rendimiento académico, y la sistematización de los resultados semestrales, que se reportan al Director de Escuela Profesional. (Art. 10° - Reglamento CU-0220-2017)",
+        "categoria": "tutorias",
+        "subcategoria": "funciones_tutor"
+      },
+      {
+        "pregunta": "¿Cuáles son las principales funciones del Tutor Académico frente a sus tutorados?",
+        "respuesta": "El Tutor Académico debe: recibir información de los docentes sobre el desempeño de sus tutorados; contactar a los estudiantes que no asistan habitualmente a clase para conocer las razones; comunicar al Comité Tutorial (a través del Director de Escuela) los aspectos relevantes sobre la formación de sus tutorados; orientar individualmente al estudiante en su proceso de aprendizaje y organización del tiempo; dar seguimiento documentado de cada tutorado, incluyendo una valoración global al final del curso; y, en circunstancias graves, informar a los padres o representantes legales solo en casos excepcionales y de acuerdo con el Comité Tutorial. (Art. 13° - Reglamento CU-0220-2017)",
+        "categoria": "tutorias",
+        "subcategoria": "funciones_tutor"
+      },
+      {
+        "pregunta": "¿Quién supervisa la labor de los tutores y comités tutoriales?",
+        "respuesta": "La actividad tutorial, tanto de los tutores como de los Comités Tutoriales de cada Escuela Profesional, es supervisada por el Vicerrectorado Académico, que puede solicitar informes y emitir las directivas e indicaciones que considere necesarias. (Art. 11° - Reglamento CU-0220-2017)",
+        "categoria": "tutorias",
+        "subcategoria": "funciones_tutor"
+      }
+    ]
+  },
+  "academico": {
+    "malla_curricular": [
+      {
+        "pregunta": "¿Cuántos cursos tiene la carrera de Ingeniería Informática?",
+        "respuesta": "La carrera de Ingeniería Informática e Ingeniería de Sistemas tiene un total de 59 cursos distribuidos en 10 semestres, con un total de 220 créditos. (Malla Curricular EIIS 2025)",
+        "categoria": "academico",
+        "subcategoria": "malla_curricular"
+      },
+      {
+        "pregunta": "¿Cómo se distribuyen los cursos por categoría?",
+        "respuesta": "La malla curricular se distribuye así: Estudios Generales: 10 cursos, 37 créditos (17%); Estudios Específicos: 25 cursos, 94 créditos (43%); Estudios de Especialidad: 20 cursos, 75 créditos (34%); Actividades Extracurriculares: 3 cursos, 6 créditos (3%); Prácticas Pre-profesionales: 1 curso, 8 créditos (4%). Total: 59 cursos, 220 créditos. (Malla Curricular EIIS 2025)",
+        "categoria": "academico",
+        "subcategoria": "malla_curricular"
+      },
+      {
+        "pregunta": "¿Cuántos créditos debo matricular por semestre?",
+        "respuesta": "El estudiante regular puede matricularse en un máximo de 22 créditos y un mínimo de 12 créditos ofrecidos en el catálogo para el semestre académico. El estudiante con promedio ponderado igual o mayor a 16 puntos tiene derecho a matricularse hasta en 26 créditos. (Reglamento Académico - Art. 9°)",
+        "categoria": "academico",
+        "subcategoria": "malla_curricular"
+      },
+      {
+        "pregunta": "¿Cuántos semestres tiene la carrera?",
+        "respuesta": "La carrera de Ingeniería Informática e Ingeniería de Sistemas tiene 10 semestres académicos, con 22 créditos por semestre como carga estándar. (Malla Curricular EIIS 2025)",
+        "categoria": "academico",
+        "subcategoria": "malla_curricular"
+      },
+      {
+        "pregunta": "¿Qué son los Estudios Generales?",
+        "respuesta": "Los Estudios Generales comprenden 10 cursos con 37 créditos (17% del total de la carrera). Son los cursos de formación básica que se llevan en los primeros semestres: incluyen materias como Química General, Cálculo I, Física I, Historia Crítica del Perú, Álgebra y Geometría Analítica, entre otros. (Malla Curricular EIIS 2025)",
+        "categoria": "academico",
+        "subcategoria": "malla_curricular"
+      },
+      {
+        "pregunta": "¿Qué son los Estudios de Especialidad?",
+        "respuesta": "Los Estudios de Especialidad son 20 cursos con 75 créditos (34% de la carrera). Incluyen cursos avanzados como Inteligencia Artificial, Aprendizaje Profundo, Redes de Computadoras I y II, Sistemas de Internet de las Cosas (COSAI), Ingeniería de Software I y II, Ciberseguridad, entre otros. (Malla Curricular EIIS 2025)",
+        "categoria": "academico",
+        "subcategoria": "malla_curricular"
+      },
+      {
+        "pregunta": "¿Cuántos años dura la carrera de Ingeniería Informática y de Sistemas?",
+        "respuesta": "La carrera tiene una duración de 5 años, distribuidos en 10 semestres académicos, con 22 créditos por semestre como carga estándar y un total de 220 créditos para graduarse. (Malla Curricular EIIS 2025)",
+        "categoria": "academico",
+        "subcategoria": "malla_curricular"
+      },
+      {
+        "pregunta": "¿Puedo estudiar la carrera de Ingeniería Informática a distancia?",
+        "respuesta": "No. La carrera de Ingeniería Informática e Ingeniería de Sistemas de la UNSAAC es presencial. Las clases, laboratorios y prácticas se desarrollan en las instalaciones de la universidad en Cusco. (Malla Curricular EIIS 2025)",
+        "categoria": "academico",
+        "subcategoria": "malla_curricular"
+      },
+      {
+        "pregunta": "¿Qué cursos están disponibles en el área de inteligencia artificial?",
+        "respuesta": "En la malla curricular 2025, los cursos relacionados con inteligencia artificial son: Inteligencia Artificial (IFI14, Semestre VI), Aprendizaje Automático (IFI19, Semestre VII), Aprendizaje Profundo (IFI25, Semestre VIII), y Seminario de Investigación (IFI29, Semestre IX). Estos forman parte de los Estudios de Especialidad. (Malla Curricular EIIS 2025)",
+        "categoria": "academico",
+        "subcategoria": "malla_curricular"
+      },
+      {
+        "pregunta": "¿Qué cursos hay en el área de redes de computadoras?",
+        "respuesta": "La malla curricular incluye: Redes de Computadoras I (IFI21, Semestre VII) y Redes de Computadoras II (IFI27, Semestre VIII), además del curso de Sistemas de Internet de las Cosas (IFI31, Semestre IX). Estos pertenecen a los Estudios de Especialidad. (Malla Curricular EIIS 2025)",
+        "categoria": "academico",
+        "subcategoria": "malla_curricular"
+      },
+      {
+        "pregunta": "¿Qué cursos hay en ingeniería de software?",
+        "respuesta": "La malla curricular 2025 incluye: Ingeniería de Software I (Semestre VII) e Ingeniería de Software II (Semestre VIII), además de cursos relacionados como Análisis y Diseño de Sistemas de Información (Semestre IV) y Organización y Dirección de Empresas (Semestre III). (Malla Curricular EIIS 2025)",
+        "categoria": "academico",
+        "subcategoria": "malla_curricular"
+      },
+      {
+        "pregunta": "¿Qué cursos hay sobre ciberseguridad?",
+        "respuesta": "La malla curricular 2025 incluye el curso de Ciberseguridad en el Semestre IX, dentro de los Estudios de Especialidad. Este curso forma parte de la formación avanzada de la carrera. (Malla Curricular EIIS 2025)",
+        "categoria": "academico",
+        "subcategoria": "malla_curricular"
+      },
+      {
+        "pregunta": "¿Qué cursos básicos debo tomar al inicio de la carrera?",
+        "respuesta": "En los primeros semestres los cursos incluyen: Química General, Ecología y Medio Ambiente, Historia Crítica del Perú e Identidad Nacional, Física I, Álgebra y Geometría Analítica, Cálculo I (Semestre I); Fundamentos de Programación, Matemáticas Discretas I, Estadística General, Cálculo II (Semestre II). Estos son los Estudios Generales de la carrera. (Malla Curricular EIIS 2025)",
+        "categoria": "academico",
+        "subcategoria": "malla_curricular"
+      },
+      {
+        "pregunta": "¿Qué son los cursos electivos en la carrera?",
+        "respuesta": "Los cursos electivos son asignaturas opcionales que el estudiante puede elegir según su área de interés. La malla curricular 2025 contempla 4 cursos electivos, ubicados en los Semestres VI, VII, VIII y IX. Permiten al estudiante profundizar en áreas específicas dentro de los Estudios de Especialidad. (Malla Curricular EIIS 2025)",
+        "categoria": "academico",
+        "subcategoria": "malla_curricular"
+      },
+      {
+        "pregunta": "¿Qué cursos hay sobre bases de datos?",
+        "respuesta": "La malla curricular incluye: Ciencia de Datos (Semestre VI) y Análisis y Diseño de Bases de Datos / Diseño de Sistemas de Bases de Datos (Semestre IV-V). También existe el curso de Administración de Tecnologías de Información (Semestre IX). (Malla Curricular EIIS 2025)",
+        "categoria": "academico",
+        "subcategoria": "malla_curricular"
+      },
+      {
+        "pregunta": "¿Qué actividades extracurriculares forman parte de la carrera?",
+        "respuesta": "La malla curricular 2025 incluye 3 Actividades Extracurriculares con 6 créditos en total (3% de la carrera): Deportes (Semestre VI), Proyección Social (Semestre VII) y Debate (Semestre X). (Malla Curricular EIIS 2025)",
+        "categoria": "academico",
+        "subcategoria": "malla_curricular"
+      },
+      {
+        "pregunta": "¿Qué cursos se llevan en el Semestre 1 de Ingeniería Informática?",
+        "respuesta": "En el Semestre I (22 créditos) se llevan: Química General (QUG01, 4 cr.), Ecología y Medio Ambiente (CBG01, 3 cr.), Historia Crítica del Perú e Identidad Nacional (HIG01, 3 cr.), Física I (FIG01, 4 cr.), Álgebra y Geometría Analítica (MEG01, 4 cr.) y Cálculo I (MEG02, 4 cr.). (Malla Curricular EIIS 2025)",
+        "categoria": "academico",
+        "subcategoria": "malla_curricular"
+      },
+      {
+        "pregunta": "¿Qué cursos se llevan en el Semestre 2 de Ingeniería Informática?",
+        "respuesta": "En el Semestre II (22 créditos) se llevan: Fundamentos de Programación (IFI01, 3 cr.), Matemáticas Discretas I (MEI04, 4 cr.), Pensamiento Computacional e Inteligencia Artificial (IFG01, 3 cr.), Lingüística y Comunicación Humana (LCG01, 4 cr.), Estadística General (MEG03, 4 cr.) y Cálculo II (MEG04, 4 cr.). (Malla Curricular EIIS 2025)",
+        "categoria": "academico",
+        "subcategoria": "malla_curricular"
+      },
+      {
+        "pregunta": "¿Qué cursos se llevan en el Semestre 3 de Ingeniería Informática?",
+        "respuesta": "En el Semestre III (22 créditos) se llevan: Algoritmos y Estructuras de Datos I (IFI02, 4 cr.), Programación I (IFI03, 2 cr.), Matemáticas Discretas II (MEI06, 4 cr.), Física Aplicada a la Informática (FII02, 4 cr.), Álgebra Lineal Computacional (MEI05, 4 cr.) y Cálculo III (MEI09, 4 cr.). (Malla Curricular EIIS 2025)",
+        "categoria": "academico",
+        "subcategoria": "malla_curricular"
+      },
+      {
+        "pregunta": "¿Qué cursos se llevan en el Semestre 4 de Ingeniería Informática?",
+        "respuesta": "En el Semestre IV (22 créditos) se llevan: Algoritmos y Estructuras de Datos II (IFI04, 4 cr.), Programación II (IFI05, 2 cr.), Organización y Dirección de Empresas (ADI01, 4 cr.), Electrónica y Diseño Digital (EUI01, 4 cr.), Modelos Probabilísticos (IFI07, 4 cr.) y Ecuaciones Diferenciales (MEI08, 4 cr.). (Malla Curricular EIIS 2025)",
+        "categoria": "academico",
+        "subcategoria": "malla_curricular"
+      },
+      {
+        "pregunta": "¿Qué cursos se llevan en el Semestre 5 de Ingeniería Informática?",
+        "respuesta": "En el Semestre V (22 créditos) se llevan: Análisis y Diseño de Algoritmos (IFI08, 4 cr.), Programación III (IFI09, 2 cr.), Análisis y Diseño de Sistemas de Información (IFI10, 4 cr.), Organización y Arquitectura del Computador (IFI11, 4 cr.), Teoría de la Computación (IFI45, 4 cr.) y Métodos Numéricos (IFI12, 4 cr.). (Malla Curricular EIIS 2025)",
+        "categoria": "academico",
+        "subcategoria": "malla_curricular"
+      },
+      {
+        "pregunta": "¿Qué cursos se llevan en el Semestre 6 de Ingeniería Informática?",
+        "respuesta": "En el Semestre VI (22 créditos) se llevan: Actividades Extracurriculares - Deportes (EUI01, 2 cr.), Inteligencia Artificial (IFI14, 4 cr.), Fundamentos y Diseño de Bases de Datos (IFI15, 4 cr.), Sistemas Operativos (IFI16, 4 cr.), un curso Electivo (4 cr.) y Modelado y Simulación (IFI17, 4 cr.). (Malla Curricular EIIS 2025)",
+        "categoria": "academico",
+        "subcategoria": "malla_curricular"
+      },
+      {
+        "pregunta": "¿Qué cursos se llevan en el Semestre 7 de Ingeniería Informática?",
+        "respuesta": "En el Semestre VII (22 créditos) se llevan: Ciencia de Datos (IFI22, 3 cr.), Aprendizaje Automático (IFI19, 4 cr.), Metodología de Desarrollo de Software (IFI20, 5 cr.), Redes de Computadoras I (IFI21, 4 cr.), un curso Electivo (4 cr.) y Actividades Extracurriculares - Proyección Social (IFI23, 2 cr.). (Malla Curricular EIIS 2025)",
+        "categoria": "academico",
+        "subcategoria": "malla_curricular"
+      },
+      {
+        "pregunta": "¿Qué cursos se llevan en el Semestre 8 de Ingeniería Informática?",
+        "respuesta": "En el Semestre VIII (22 créditos) se llevan: Programación Paralela y Distribuida (IFI24, 4 cr.), Aprendizaje Profundo (IFI25, 4 cr.), Ingeniería de Software I (IFI26, 4 cr.), Redes de Computadoras II (IFI27, 4 cr.), Formulación de Proyectos de Tecnologías de Información (IFI28, 3 cr.) y un curso Electivo (3 cr.). (Malla Curricular EIIS 2025)",
+        "categoria": "academico",
+        "subcategoria": "malla_curricular"
+      },
+      {
+        "pregunta": "¿Qué cursos se llevan en el Semestre 9 de Ingeniería Informática?",
+        "respuesta": "En el Semestre IX (22 créditos) se llevan: Seminario de Investigación (IFI29, 3 cr.), un curso Electivo (3 cr.), Ingeniería de Software II (IFI30, 4 cr.), Sistemas de Internet de las Cosas (IFI31, 4 cr.), Ciberseguridad (IFI32, 4 cr.) y otro curso Electivo (4 cr.). (Malla Curricular EIIS 2025)",
+        "categoria": "academico",
+        "subcategoria": "malla_curricular"
+      },
+      {
+        "pregunta": "¿Qué cursos se llevan en el Semestre 10 de Ingeniería Informática?",
+        "respuesta": "En el Semestre X (22 créditos) se llevan: Trabajo de Investigación (IFI33, 4 cr.), Actividades Extracurriculares - Debate (IFI18, 2 cr.), Desarrollo de Proyectos de Ingeniería de Software (IFI34, 4 cr.), Práctica Pre Profesional (IFI66, 8 cr.) y Administración de Tecnologías de Información (IFI35, 4 cr.). (Malla Curricular EIIS 2025)",
+        "categoria": "academico",
+        "subcategoria": "malla_curricular"
+      },
+      {
+        "pregunta": "¿Cuál es el curso con mayor número de créditos entre las asignaturas regulares de la carrera?",
+        "respuesta": "Entre las asignaturas regulares, el de mayor creditaje es Metodología de Desarrollo de Software (IFI20), con 5 créditos, en el Semestre VII. Aparte de las asignaturas regulares, la Práctica Pre Profesional (Semestre X) es el componente curricular de mayor valor de todo el plan, con 8 créditos. (Malla Curricular EIIS 2025)",
+        "categoria": "academico",
+        "subcategoria": "malla_curricular"
+      },
+      {
+        "pregunta": "¿Cuántos cursos electivos hay en la malla curricular y en qué semestres?",
+        "respuesta": "Según la malla curricular 2025, hay 4 cursos electivos, ubicados en los Semestres VI, VII, VIII y IX. El nombre específico de cada electivo depende de la oferta vigente del semestre, consultable en el módulo Catálogo del sistema académico. (Malla Curricular EIIS 2025)",
+        "categoria": "academico",
+        "subcategoria": "malla_curricular"
+      },
+      {
+        "pregunta": "¿Cuántas actividades extracurriculares contempla la malla y en qué semestres?",
+        "respuesta": "La malla curricular contempla 3 Actividades Extracurriculares con 6 créditos en total: Deportes (Semestre VI, 2 cr.), Proyección Social (Semestre VII, 2 cr.) y Debate (Semestre X, 2 cr.). (Malla Curricular EIIS 2025)",
+        "categoria": "academico",
+        "subcategoria": "malla_curricular"
+      },
+      {
+        "pregunta": "¿Qué curso de investigación cierra el plan de estudios y cuál lo antecede?",
+        "respuesta": "El plan de estudios cierra con el curso Trabajo de Investigación (IFI33, Semestre X, 4 créditos), precedido por el Seminario de Investigación (IFI29, Semestre IX, 3 créditos). (Malla Curricular EIIS 2025)",
+        "categoria": "academico",
+        "subcategoria": "malla_curricular"
+      },
+      {
+        "pregunta": "¿En qué semestre se introduce la programación por primera vez en la carrera?",
+        "respuesta": "La programación se introduce en el Semestre II, con el curso Fundamentos de Programación (IFI01, 3 créditos). (Malla Curricular EIIS 2025)",
+        "categoria": "academico",
+        "subcategoria": "malla_curricular"
+      }
+    ],
+    "matricula": [
+      {
+        "pregunta": "¿Cómo realizo mi matrícula en el sistema académico?",
+        "respuesta": "El proceso de matrícula tiene estos pasos: 1) Ingresar a http://ccomputo.unsaac.edu.pe y autenticarse con tu usuario y la clave del voucher de pago. 2) Ir al módulo de Matrícula. 3) Leer y aceptar los términos y condiciones (Reglamento Académico). 4) Verificar los cursos no ofrecidos para el semestre. 5) Consultar el catálogo de cursos disponibles. 6) Seleccionar los cursos y presionar Siguiente. 7) Confirmar la matrícula. (Manual de Usuario Alumno - UNSAAC)",
+        "categoria": "academico",
+        "subcategoria": "matricula"
+      },
+      {
+        "pregunta": "¿Cómo consulto mi escala de pagos antes de matricularme?",
+        "respuesta": "Para consultar tu escala de pagos: 1) Ingresar a la página del sistema académico. 2) Seleccionar la opción Escala de Pagos en el menú Consultas. 3) Ingresar tu código de alumno. 4) Seleccionar tu carrera profesional. 5) Presionar el botón Consultar Escala. El sistema mostrará los conceptos de pago y los impedimentos de matrícula que debes regularizar. (Manual de Usuario Alumno - UNSAAC)",
+        "categoria": "academico",
+        "subcategoria": "matricula"
+      },
+      {
+        "pregunta": "¿Cómo obtengo mi constancia de matrícula?",
+        "respuesta": "Para obtener tu constancia de matrícula: 1) Ingresar al sistema académico en http://ccomputo.unsaac.edu.pe. 2) Ir al menú Reportes y seleccionar Constancia de Matrícula. 3) Elegir el semestre correspondiente. 4) Presionar el botón Consultar. El sistema mostrará los cursos en los que estás matriculado y te permitirá descargar el sílabo de cada curso. (Manual de Usuario Alumno - UNSAAC)",
+        "categoria": "academico",
+        "subcategoria": "matricula"
+      },
+      {
+        "pregunta": "¿Cómo consulto mis notas?",
+        "respuesta": "Para consultar tu constancia de notas: 1) Ingresar al sistema académico. 2) Ir al menú Reportes y seleccionar Constancia de Notas. 3) Elegir el semestre del que deseas ver las notas. 4) Presionar Consultar. Verás los promedios parciales, exámenes sustitutorios, exámenes de subsanación y el promedio final. Puedes presionar Detalle para ver las fórmulas de cálculo usadas. (Manual de Usuario Alumno - UNSAAC)",
+        "categoria": "academico",
+        "subcategoria": "matricula"
+      },
+      {
+        "pregunta": "¿Cómo consulto el catálogo de cursos del semestre?",
+        "respuesta": "Para consultar el catálogo de cursos: 1) Ingresar al sistema académico. 2) En el menú Consultas, seleccionar Catálogos. 3) Elegir tu carrera profesional y presionar Ver para visualizar el catálogo, o XLS para descargarlo. El catálogo muestra: código de curso, nombre, horario, categoría, prerrequisitos, creditaje y docente asignado. (Manual de Usuario Alumno - UNSAAC)",
+        "categoria": "academico",
+        "subcategoria": "matricula"
+      },
+      {
+        "pregunta": "¿Qué tipos de matrícula existen en la UNSAAC?",
+        "respuesta": "Existen dos tipos: Matrícula Regular, donde el estudiante registra un mínimo de 12 créditos y se obliga a cumplir deberes y gozar derechos que reconocen las normas; y Matrícula No Regular, para estudiantes con bajo rendimiento académico u otra circunstancia académica que registran menos de 12 créditos. La matrícula no regular no puede ser indefinida; el plazo máximo es de tres semestres consecutivos. (Reglamento Académico - Art. 8°)",
+        "categoria": "academico",
+        "subcategoria": "matricula"
+      },
+      {
+        "pregunta": "¿Qué es un estudiante regular y no regular?",
+        "respuesta": "Estudiante regular: registra matrícula en un mínimo de 12 créditos. Estudiante no regular: por bajo rendimiento académico u otra circunstancia, solo puede registrar matrícula en menos de 12 créditos. Esta calidad no puede ser indefinida; el plazo máximo permitido es de tres semestres consecutivos. (Reglamento Académico - Art. 3°)",
+        "categoria": "academico",
+        "subcategoria": "matricula"
+      },
+      {
+        "pregunta": "¿Qué hago si tengo problemas con mi matrícula?",
+        "respuesta": "Si tienes problemas con tu matrícula debes: 1) Verificar en el sistema académico (http://ccomputo.unsaac.edu.pe) si tienes impedimentos de matrícula en la consulta de Escala de Pagos. 2) Regularizar los impedimentos encontrados. 3) Si el problema persiste, acudir directamente a la Dirección de la Escuela Profesional o a la oficina de trámites administrativos. El Director de Escuela Profesional es el responsable de velar por el cumplimiento de las matrículas. (Manual de Usuario Alumno - UNSAAC / Reglamento Académico)",
+        "categoria": "academico",
+        "subcategoria": "matricula"
+      },
+      {
+        "pregunta": "¿Cómo convalido asignaturas de otra universidad?",
+        "respuesta": "La convalidación de asignaturas debe tramitarse en la Dirección de la Escuela Profesional de Ingeniería Informática y Sistemas. Debes presentar los documentos que acrediten los cursos aprobados en la otra universidad (certificado de notas, sílabos) para que el Comité de la Escuela evalúe la equivalencia con los cursos de la malla curricular. Consulta en secretaría los formatos y requisitos específicos actualizados. (Reglamento Académico UNSAAC)",
+        "categoria": "academico",
+        "subcategoria": "matricula"
+      },
+      {
+        "pregunta": "¿Puedo ingresar por traslado desde otra universidad?",
+        "respuesta": "Sí. La UNSAAC reconoce la matrícula de estudiantes por traslado de otras universidades nacionales o internacionales, en los mismos términos del estudiante regular. El trámite debe realizarse en la oficina de admisión y en la Dirección de la Escuela Profesional correspondiente. (Reglamento Académico - Art. 8°)",
+        "categoria": "academico",
+        "subcategoria": "matricula"
+      },
+      {
+        "pregunta": "¿Cómo veo el horario de un curso antes de matricularme en él?",
+        "respuesta": "En la pantalla de selección de cursos para matrícula, presiona el botón Detalles junto al curso que te interesa. Se abrirá una ventana con el nombre del curso, créditos, categoría, docente y el horario (día y hora) en el que se dicta. (Manual de Usuario Alumno - UNSAAC)",
+        "categoria": "academico",
+        "subcategoria": "matricula"
+      },
+      {
+        "pregunta": "¿Puedo cambiar los cursos que elegí antes de confirmar mi matrícula?",
+        "respuesta": "Sí. En la ventana de confirmación de matrícula puedes presionar el botón Elegir otros Cursos para regresar al paso anterior y agregar o quitar cursos, antes de presionar Confirmar Matrícula de forma definitiva. (Manual de Usuario Alumno - UNSAAC)",
+        "categoria": "academico",
+        "subcategoria": "matricula"
+      },
+      {
+        "pregunta": "¿Cómo consulto mi horario de clases luego de matricularme?",
+        "respuesta": "Después de matricularte, presiona el botón Horario en la parte superior derecha de la pantalla del módulo de Matrícula. Se mostrará una grilla con los días y horas de todos los cursos en los que quedaste matriculado. (Manual de Usuario Alumno - UNSAAC)",
+        "categoria": "academico",
+        "subcategoria": "matricula"
+      },
+      {
+        "pregunta": "¿Qué información muestra el sistema al finalizar mi matrícula?",
+        "respuesta": "Al confirmar la matrícula, el sistema muestra la Constancia de Matrícula del semestre con el listado de cursos en los que quedaste matriculado, el total de créditos matriculados y el tipo de matrícula realizado (por ejemplo, Regular). (Manual de Usuario Alumno - UNSAAC)",
+        "categoria": "academico",
+        "subcategoria": "matricula"
+      }
+    ],
+    "practicas_preprofesionales": [
+      {
+        "pregunta": "¿Qué son las prácticas pre-profesionales?",
+        "respuesta": "Las Prácticas Pre-profesionales son un componente curricular obligatorio de la carrera. Equivalen a 1 curso con 8 créditos (4% del total de la carrera). Se realizan en empresas o instituciones relacionadas con la informática y sistemas, permitiendo al estudiante aplicar los conocimientos adquiridos en un entorno profesional real. (Malla Curricular EIIS 2025)",
+        "categoria": "academico",
+        "subcategoria": "practicas_preprofesionales"
+      },
+      {
+        "pregunta": "¿En qué semestre se realizan las prácticas pre-profesionales?",
+        "respuesta": "Las Prácticas Pre-profesionales se ubican en el décimo semestre (Semestre X) de la malla curricular de Ingeniería Informática e Ingeniería de Sistemas, con un valor de 8 créditos. (Malla Curricular EIIS 2025)",
+        "categoria": "academico",
+        "subcategoria": "practicas_preprofesionales"
+      }
+    ]
+  },
+  "servicios": {
+    "bienestar_universitario": [
+      {
+        "pregunta": "¿Qué es la Unidad de Bienestar Universitario?",
+        "respuesta": "Es la dependencia de la UNSAAC que brinda servicios de apoyo integral al estudiante. El tutor académico puede derivar al estudiante a la Unidad de Bienestar Universitario de la Dirección de Bienestar y Responsabilidad Social cuando considere que el estudiante necesita atención especializada (dificultades de aprendizaje, problemas personales, discapacidad, etc.). (Art. 10° y 13.9° - Reglamento CU-0220-2017)",
+        "categoria": "servicios",
+        "subcategoria": "bienestar_universitario"
+      },
+      {
+        "pregunta": "¿Cuándo me puede derivar mi tutor a bienestar universitario?",
+        "respuesta": "Cuando el docente tutor considere que el estudiante tiene necesidad de atención especializada, ya sea por dificultades para el aprendizaje, problemas en sus relaciones personales, presencia de alguna discapacidad u otras causas no académicas que afecten su rendimiento. (Art. 10° y 13.9° - Reglamento CU-0220-2017)",
+        "categoria": "servicios",
+        "subcategoria": "bienestar_universitario"
+      },
+      {
+        "pregunta": "¿Qué servicios brinda bienestar universitario?",
+        "respuesta": "La Dirección de Bienestar y Responsabilidad Social de la UNSAAC ofrece servicios de salud, psicología, comedor universitario, apoyo social y otros servicios de atención al estudiante. El tutor puede dirigir al estudiante a estos servicios cuando lo estime conveniente. (Art. 13.9° - Reglamento CU-0220-2017)",
+        "categoria": "servicios",
+        "subcategoria": "bienestar_universitario"
+      }
+    ],
+    "movilidad_estudiantil": [
+      {
+        "pregunta": "¿Qué es la movilidad estudiantil en la UNSAAC?",
+        "respuesta": "La movilidad estudiantil permite a los alumnos realizar intercambios académicos con otras universidades nacionales o internacionales. La UNSAAC reconoce la matrícula de estudiantes graduados, titulados y de traslados nacionales o internacionales en los mismos términos del estudiante regular. (Reglamento Académico - Art. 8°)",
+        "categoria": "servicios",
+        "subcategoria": "movilidad_estudiantil"
+      }
+    ],
+    "apoyo_academico": [
+      {
+        "pregunta": "¿Qué apoyo académico puedo recibir como estudiante de la EIIS?",
+        "respuesta": "Como estudiante de la Escuela de Ingeniería Informática y Sistemas puedes acceder a: tutoría académica personalizada con un docente tutor asignado, orientación en metodología de estudio, derivación a servicios especializados de bienestar universitario, acceso a la biblioteca y laboratorios de la universidad, y apoyo en el proceso de inserción laboral en los últimos semestres. (Reglamento CU-0220-2017 - Art. 13°)",
+        "categoria": "servicios",
+        "subcategoria": "apoyo_academico"
+      },
+      {
+        "pregunta": "¿Qué tipo de apoyo académico reciben los estudiantes de la EIIS?",
+        "respuesta": "Los estudiantes reciben: tutoría académica personalizada con un docente tutor asignado desde el primer semestre, orientación en metodología de estudio y organización del tiempo, apoyo en la comprensión de la estructura curricular y sus itinerarios, derivación a bienestar universitario cuando hay necesidades especiales, y orientación hacia la vida profesional en los últimos semestres. (Art. 13° - Reglamento CU-0220-2017)",
+        "categoria": "servicios",
+        "subcategoria": "apoyo_academico"
+      },
+      {
+        "pregunta": "¿Qué hago si tengo dificultades en mis cursos?",
+        "respuesta": "Si tienes dificultades académicas debes: 1) Comunicarte con tu tutor académico asignado, quien puede orientarte y hacer seguimiento a tu desempeño. 2) El tutor puede derivarte a la Unidad de Bienestar Universitario si la dificultad tiene causas no académicas. 3) También puedes solicitar reuniones adicionales con tu tutor fuera de los tres momentos obligatorios del semestre. (Art. 10° y 13° - Reglamento CU-0220-2017)",
+        "categoria": "servicios",
+        "subcategoria": "apoyo_academico"
+      },
+      {
+        "pregunta": "¿Quién es mi tutor académico y dónde reviso mis notas y matrícula?",
+        "respuesta": "El acompañamiento académico personalizado lo brinda tu Tutor Académico, asignado desde tu primer semestre según el Reglamento de Tutoría Académica; para saber quién es, consulta en la Dirección de tu Escuela Profesional. Para revisar tus notas y matrícula de forma operativa, usa el Sistema Académico UNSAAC (http://ccomputo.unsaac.edu.pe), en los módulos Constancia de Notas y Constancia de Matrícula. (Reglamento CU-0220-2017 / Manual de Usuario Alumno - UNSAAC)",
+        "categoria": "servicios",
+        "subcategoria": "apoyo_academico"
+      },
+      {
+        "pregunta": "¿En qué momentos del semestre conviene revisar mi constancia de notas junto con mi tutor?",
+        "respuesta": "El Reglamento de Tutoría fija tres momentos clave de tutoría: al inicio del semestre, después de la primera evaluación parcial y una semana antes de finalizar el semestre. Revisar tu Constancia de Notas en el sistema académico antes de cada uno de estos encuentros te permite conversar con tu tutor sobre tu avance real. (Art. 12° - Reglamento CU-0220-2017 / Manual de Usuario Alumno - UNSAAC)",
+        "categoria": "servicios",
+        "subcategoria": "apoyo_academico"
+      }
+    ]
+  },
+  "faq": {
+    "sistema_academico": [
+      {
+        "pregunta": "¿Cuál es la dirección web del sistema académico de la UNSAAC?",
+        "respuesta": "El sistema académico de la UNSAAC para alumnos está disponible en: http://ccomputo.unsaac.edu.pe. Desde ahí puedes acceder a matrícula, constancia de matrícula, constancia de notas, catálogo de cursos y escala de pagos. (Manual de Usuario Alumno - UNSAAC)",
+        "categoria": "faq",
+        "subcategoria": "sistema_academico"
+      },
+      {
+        "pregunta": "¿Cómo inicio sesión en el sistema académico?",
+        "respuesta": "Para iniciar sesión: 1) Ingresar a http://ccomputo.unsaac.edu.pe. 2) Hacer clic en el enlace Matrícula (módulo para alumnos). 3) Ingresar tu usuario de alumno. 4) Ingresar la clave contenida en tu voucher de pago. 5) Ingresar el código CAPTCHA. 6) Presionar el botón Iniciar Sesión. (Manual de Usuario Alumno - UNSAAC)",
+        "categoria": "faq",
+        "subcategoria": "sistema_academico"
+      },
+      {
+        "pregunta": "¿Qué módulos tiene el sistema académico para alumnos?",
+        "respuesta": "El sistema académico ofrece los siguientes módulos para alumnos: Matrícula (registro de cursos), Constancia de Matrícula (ver y descargar), Constancia de Notas (por semestre con detalle), Catálogo de Cursos (oferta del semestre), Escala de Pagos (consulta de montos e impedimentos) y Alumnos por Curso (consulta de compañeros). (Manual de Usuario Alumno - UNSAAC)",
+        "categoria": "faq",
+        "subcategoria": "sistema_academico"
+      },
+      {
+        "pregunta": "¿Cómo consulto mis compañeros de curso?",
+        "respuesta": "Para consultar los alumnos matriculados en un curso: 1) En el menú Consultas, seleccionar Alumnos por Curso. 2) Ingresar el código del curso. 3) Elegir el semestre. 4) Presionar Consultar. El sistema mostrará los datos del curso y el listado de alumnos matriculados. (Manual de Usuario Alumno - UNSAAC)",
+        "categoria": "faq",
+        "subcategoria": "sistema_academico"
+      },
+      {
+        "pregunta": "¿Cómo cierro sesión correctamente en el sistema académico?",
+        "respuesta": "Para cerrar sesión correctamente en el sistema académico debes presionar el botón Cerrar Sesión ubicado en la parte superior derecha de la pantalla de inicio. Esta es la forma correcta de salir del sistema y evitar que otra persona acceda a tu cuenta. (Manual de Usuario Alumno - UNSAAC)",
+        "categoria": "faq",
+        "subcategoria": "sistema_academico"
+      },
+      {
+        "pregunta": "¿Qué significan las siglas AC, EO, EP, TR, PC, PD, PL y SE en mi constancia de notas?",
+        "respuesta": "Son los tipos de evaluación: AC = Actividades, EO = Examen Oral, EP = Examen Parcial, TR = Trabajos o Asignaciones, PC = Promedio de Prácticas Calificadas, PD = Promedio de Prácticas Dirigidas, PL = Promedio de Laboratorios y SE = Seminario. Esta leyenda aparece en la Constancia de Notas Detallada de cada curso. (Manual de Usuario Alumno - UNSAAC)",
+        "categoria": "faq",
+        "subcategoria": "sistema_academico"
+      },
+      {
+        "pregunta": "¿Cómo funciona el examen sustitutorio en el cálculo de mi promedio?",
+        "respuesta": "Según las fórmulas que muestra el sistema en la Constancia de Notas Detallada, el examen sustitutorio (SUST) sustituye al examen parcial (EP) más bajo que el estudiante haya obtenido, antes de calcular el promedio final del curso. (Manual de Usuario Alumno - UNSAAC)",
+        "categoria": "faq",
+        "subcategoria": "sistema_academico"
+      }
+    ],
+    "procesos_administrativos": [
+      {
+        "pregunta": "¿Quién tiene derecho a registrar matrícula en la UNSAAC?",
+        "respuesta": "Tiene derecho a registrar matrícula: el estudiante regular que curse estudios de pregrado en la UNSAAC, el estudiante no regular con autorización del Director de Escuela Profesional, los ingresados que alcanzaron vacante en el proceso de admisión, y quien desee reiniciar estudios con resolución respectiva (solo si dejó de estudiar hasta 6 semestres consecutivos). (Reglamento Académico - Art. 4°)",
+        "categoria": "faq",
+        "subcategoria": "procesos_administrativos"
+      },
+      {
+        "pregunta": "¿Qué hago si tengo impedimentos de matrícula?",
+        "respuesta": "Los impedimentos de matrícula se muestran en la consulta de Escala de Pagos del sistema académico. Debes regularizarlos antes de poder realizar tu matrícula. Consulta en la Dirección de la Escuela Profesional o en las oficinas administrativas correspondientes para conocer cómo subsanar cada impedimento. (Manual de Usuario Alumno - UNSAAC)",
+        "categoria": "faq",
+        "subcategoria": "procesos_administrativos"
+      },
+      {
+        "pregunta": "¿Puedo matricularme en un curso sin haber aprobado el prerrequisito?",
+        "respuesta": "No. Si un curso no aparece en tu lista de cursos disponibles para matrícula, es porque algún prerrequisito no ha sido aprobado. Solo en el caso de matrícula no regular para egresar, el estudiante puede matricularse en un máximo de 30 créditos y como mínimo en una asignatura, sin exigir aprobación de prerrequisitos, pero requiere autorización expresa del Decano. (Reglamento Académico - Art. 8°)",
+        "categoria": "faq",
+        "subcategoria": "procesos_administrativos"
+      },
+      {
+        "pregunta": "¿Cómo descargo el sílabo de un curso?",
+        "respuesta": "Para descargar el sílabo de un curso: 1) Ingresar al sistema académico. 2) Ir a Constancia de Matrícula. 3) Seleccionar el semestre. 4) Presionar Consultar. 5) En el listado de cursos matriculados, hacer clic en el ícono de sílabo (columna SÍLABO) del curso correspondiente. (Manual de Usuario Alumno - UNSAAC)",
+        "categoria": "faq",
+        "subcategoria": "procesos_administrativos"
+      },
+      {
+        "pregunta": "¿Cómo imprimo mi constancia de notas?",
+        "respuesta": "Para imprimir tu constancia de notas detallada: 1) Acceder a Constancia de Notas en el sistema académico. 2) Seleccionar el semestre y presionar Consultar. 3) Hacer clic en Detalle del curso que deseas imprimir. 4) En la constancia detallada, presionar el botón Imprimir ubicado al final de la página. (Manual de Usuario Alumno - UNSAAC)",
+        "categoria": "faq",
+        "subcategoria": "procesos_administrativos"
+      },
+      {
+        "pregunta": "¿Qué documentos necesito para matricularme?",
+        "respuesta": "Para realizar tu matrícula necesitas: 1) Voucher de pago del Banco de la Nación (derechos de matrícula, biblioteca y servicios varios). 2) Tu código de alumno. 3) No tener impedimentos de matrícula registrados en el sistema. Puedes consultar tu escala de pagos e impedimentos en http://ccomputo.unsaac.edu.pe antes de iniciar el proceso. (Manual de Usuario Alumno - UNSAAC)",
+        "categoria": "faq",
+        "subcategoria": "procesos_administrativos"
+      },
+      {
+        "pregunta": "¿Cómo obtengo una constancia de estudios?",
+        "respuesta": "Para obtener una constancia de estudios debes acudir a la Dirección de Registro y Servicios Académicos de la UNSAAC o a la secretaría de la Escuela Profesional. Para constancias de matrícula o de notas puedes generarlas directamente desde el sistema académico en http://ccomputo.unsaac.edu.pe accediendo a los módulos Constancia de Matrícula o Constancia de Notas. (Manual de Usuario Alumno - UNSAAC)",
+        "categoria": "faq",
+        "subcategoria": "procesos_administrativos"
+      },
+      {
+        "pregunta": "¿Puedo actualizar mis datos personales en el sistema?",
+        "respuesta": "Sí. En el sistema académico de la UNSAAC existe el módulo Actualización de Datos Personales, accesible desde el menú Procesos después de iniciar sesión en http://ccomputo.unsaac.edu.pe. (Manual de Usuario Alumno - UNSAAC)",
+        "categoria": "faq",
+        "subcategoria": "procesos_administrativos"
+      }
+    ],
+    "cierre_conversacion": [
+      {
+        "pregunta": "Salir",
+        "respuesta": "¡Hasta luego! Si tienes más consultas sobre la Escuela de Ingeniería Informática y Sistemas de la UNSAAC, no dudes en volver. ¡Éxitos en tus estudios!",
+        "categoria": "faq",
+        "subcategoria": "cierre_conversacion"
+      },
+      {
+        "pregunta": "Adiós",
+        "respuesta": "¡Hasta pronto! Recuerda que puedes consultar cualquier duda sobre tutorías, matrícula o servicios universitarios aquí. ¡Mucho éxito!",
+        "categoria": "faq",
+        "subcategoria": "cierre_conversacion"
+      },
+      {
+        "pregunta": "Gracias, eso es todo",
+        "respuesta": "¡Con gusto! Fue un placer ayudarte. Si necesitas más información sobre la EIIS-UNSAAC, aquí estaré. ¡Éxitos!",
+        "categoria": "faq",
+        "subcategoria": "cierre_conversacion"
+      },
+      {
+        "pregunta": "No tengo más preguntas",
+        "respuesta": "Perfecto. Recuerda que puedes volver cuando necesites información sobre tutorías, cursos, matrícula o servicios de la Escuela. ¡Hasta pronto!",
+        "categoria": "faq",
+        "subcategoria": "cierre_conversacion"
+      }
+    ]
+  }
+}
